@@ -71,9 +71,13 @@ set arqpython=python-3.13.0-amd64.exe
 set nomepython=python
 set downgetpip=https://bootstrap.pypa.io/get-pip.py
 
-set downdbeaver=https://dbeaver.io/files/dbeaver-ce-latest-win32.win32.x86_64.zip
-set arqdbeaver=dbeaver-ce-latest-win32.win32.x86_64.zip
-set nomedbeaver=dbeaver-ce-latest-win32.win32.x86_64
+::set downdbeaver=https://dbeaver.io/files/dbeaver-ce-latest-win32.win32.x86_64.zip
+set downdbeaver=https://dbeaver.io/files/dbeaver-ce-latest-windows-x86_64.zip
+::set arqdbeaver=dbeaver-ce-latest-win32.win32.x86_64.zip
+set arqdbeaver=dbeaver-ce-26.3.0-windows-x86_64.zip
+::set nomedbeaver=dbeaver-ce-latest-win32.win32.x86_64
+set nomedbeaver=dbeaver
+
 
 set downyed=https://www.yworks.com/resources/yed/demo/yEd-3.23.2.zip
 set arqyed=yEd-3.23.2.zip
