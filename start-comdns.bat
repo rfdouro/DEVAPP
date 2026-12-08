@@ -74,7 +74,7 @@ set downgetpip=https://bootstrap.pypa.io/get-pip.py
 ::set downdbeaver=https://dbeaver.io/files/dbeaver-ce-latest-win32.win32.x86_64.zip
 set downdbeaver=https://dbeaver.io/files/dbeaver-ce-latest-windows-x86_64.zip
 ::set arqdbeaver=dbeaver-ce-latest-win32.win32.x86_64.zip
-set arqdbeaver=dbeaver-ce-26.3.0-windows-x86_64.zip
+set arqdbeaver=dbeaver-ce-latest-windows-x86_64.zip
 ::set nomedbeaver=dbeaver-ce-latest-win32.win32.x86_64
 set nomedbeaver=dbeaver
 
